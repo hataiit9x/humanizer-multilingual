@@ -1,0 +1,23 @@
+{
+  "name": "humanizer-multilingual",
+  "version": "1.0.0",
+  "author": "hataiit9x",
+  "repository": "github:hataiit9x/humanizer-multilingual",
+  "scripts": {
+    "test": "node --test tests/install.test.mjs"
+  },
+  "description": "Install Humanizer and configure all-language response checks for local AI agents",
+  "license": "MIT",
+  "bin": {
+    "humanizer-multilingual": "bin/install.mjs"
+  },
+  "engines": {
+    "node": ">=20.1"
+  },
+  "files": [
+    "bin/*.mjs",
+    "skills/humanizer-multilingual",
+    "!**/__pycache__/**",
+    "!**/*.pyc"
+  ]
+}
