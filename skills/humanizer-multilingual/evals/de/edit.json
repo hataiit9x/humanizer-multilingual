@@ -1,0 +1,6 @@
+[
+  {
+    "input": "„Die Einreichung des Antrags muss bis zum 3. Mai erfolgen.“",
+    "expected": "„Der Antrag muss bis zum 3. Mai eingereicht werden.“"
+  }
+]

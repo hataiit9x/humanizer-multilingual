@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer Multilingual"
+  short_description: "Edit natural prose in nine languages while preserving facts"
+  default_prompt: "Use $humanizer-multilingual to edit my draft in its original language and preserve my voice."

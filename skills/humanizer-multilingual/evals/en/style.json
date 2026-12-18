@@ -1,0 +1,42 @@
+[
+  {
+    "id": "en01",
+    "candidate": "In today's fast-paced world, teams need tools.",
+    "control": "In today's meeting, we agreed to wait."
+  },
+  {
+    "id": "en02",
+    "candidate": "Let's dive into the details.",
+    "control": "Let's dive into the pool."
+  },
+  {
+    "id": "en03",
+    "candidate": "It is important to note that fees vary.",
+    "control": "Note that fees vary."
+  },
+  {
+    "id": "en04",
+    "candidate": "The launch stands as a testament to our drive.",
+    "control": "The witness gave testimony."
+  },
+  {
+    "id": "en05",
+    "candidate": "We could potentially ship on Friday.",
+    "control": "We could ship on Friday."
+  },
+  {
+    "id": "en06",
+    "candidate": "This plays a pivotal role in success.",
+    "control": "The key role is read-only."
+  },
+  {
+    "id": "en07",
+    "candidate": "We need to leverage the power of automation.",
+    "control": "Measure the power of the motor."
+  },
+  {
+    "id": "en08",
+    "candidate": "I hope this helps!",
+    "control": "I hope this helps you sleep."
+  }
+]

@@ -1,0 +1,34 @@
+[
+  [
+    "\\bin today['’]s fast[- ]paced world\\b",
+    "Open with the specific change."
+  ],
+  [
+    "\\blet['’]s dive into (?:the details|this topic|the world of)\\b",
+    "Start with the subject."
+  ],
+  [
+    "\\bit(?: is|['’]s) important to note that\\b",
+    "Keep the warning, trim the lead-in."
+  ],
+  [
+    "\\bstands? as a testament to\\b",
+    "Name the evidence."
+  ],
+  [
+    "\\b(?:could|might|may) potentially\\b",
+    "Keep one marker of uncertainty."
+  ],
+  [
+    "\\bplays? a pivotal role in\\b",
+    "Say what it does."
+  ],
+  [
+    "\\bleverage the power of\\b",
+    "Consider 'use' and a concrete object."
+  ],
+  [
+    "\\bi hope this helps[.!]?\\s*$",
+    "Keep only if the closing fits the relationship."
+  ]
+]

@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "languages": {
+    "vi": {
+      "name": "Tiếng Việt",
+      "level": "full",
+      "guide": "references/vi/guide.md",
+      "scanner": "scripts/scan.py"
+    },
+    "en": {
+      "name": "English",
+      "level": "full",
+      "guide": "references/en/guide.md",
+      "scanner": "scripts/style.py"
+    },
+    "ja": {
+      "name": "日本語",
+      "level": "full",
+      "guide": "references/ja/guide.md",
+      "scanner": "scripts/style.py"
+    },
+    "ko": {
+      "name": "한국어",
+      "level": "full",
+      "guide": "references/ko/guide.md",
+      "scanner": "scripts/style.py"
+    },
+    "zh": {
+      "name": "中文",
+      "level": "full",
+      "guide": "references/zh/guide.md",
+      "scanner": "scripts/style.py"
+    },
+    "es": {
+      "name": "Español",
+      "level": "basic",
+      "guide": "references/es/guide.md",
+      "scanner": null
+    },
+    "fr": {
+      "name": "Français",
+      "level": "basic",
+      "guide": "references/fr/guide.md",
+      "scanner": null
+    },
+    "de": {
+      "name": "Deutsch",
+      "level": "basic",
+      "guide": "references/de/guide.md",
+      "scanner": null
+    },
+    "pt": {
+      "name": "Português",
+      "level": "basic",
+      "guide": "references/pt/guide.md",
+      "scanner": null
+    }
+  }
+}
